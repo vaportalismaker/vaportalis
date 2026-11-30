@@ -740,10 +740,10 @@ const feedbackExplanation = document.getElementById("feedback-explanation");
 const nextControls = document.getElementById("next-controls");
 
 let currentCategory = "";
-// Зберігаємо чергу перемішаних індексів для кожної категорії, щоб питання не повторювалися
+
 let questionQueues = {};
 
-// 1. Створюємо 7 кнопок категорій при завантаженні
+
 function initCategories() {
     categoriesGrid.innerHTML = "";
     Object.keys(quizData).forEach(categoryName => {
@@ -755,7 +755,7 @@ function initCategories() {
     });
 }
 
-// Перемішування масиву (алгоритм Фішера — Єйтса)
+
 function shuffleArray(arr) {
     for (let i = arr.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -764,7 +764,6 @@ function shuffleArray(arr) {
     return arr;
 }
 
-// Отримуємо наступне випадкове питання без повторів
 function getNextQuestion(categoryName) {
     const questions = quizData[categoryName];
     if (!questionQueues[categoryName] || questionQueues[categoryName].length === 0) {
@@ -775,7 +774,6 @@ function getNextQuestion(categoryName) {
     return questions[nextIndex];
 }
 
-// 2. Запуск обраної категорії
 function startCategory(categoryName) {
     currentCategory = categoryName;
     currentCategoryBadge.textContent = categoryName;
@@ -784,7 +782,7 @@ function startCategory(categoryName) {
     loadQuestion();
 }
 
-// 3. Виведення запитання та варіантів
+
 function loadQuestion() {
     const q = getNextQuestion(currentCategory);
 
@@ -805,7 +803,7 @@ function loadQuestion() {
     });
 }
 
-// 4. Обробка відповіді гравця
+
 function handleAnswer(selectedIndex, questionObj) {
     const allButtons = optionsContainer.querySelectorAll(".option-btn");
     const isCorrect = selectedIndex === questionObj.correct;
@@ -820,7 +818,7 @@ function handleAnswer(selectedIndex, questionObj) {
         }
     });
 
-    // Показуємо статус та пояснення
+
     feedbackBox.classList.remove("hidden");
     if (isCorrect) {
         feedbackBox.classList.add("is-correct");
@@ -834,7 +832,6 @@ function handleAnswer(selectedIndex, questionObj) {
     nextControls.classList.remove("hidden");
 }
 
-// Повернення до вибору категорій
 function showCategories() {
     quizScreen.classList.add("hidden");
     categoryScreen.classList.remove("hidden");
@@ -846,4 +843,3 @@ document.getElementById("next-question-btn").addEventListener("click", loadQuest
 
 // Запуск
 initCategories();
-
