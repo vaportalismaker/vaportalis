@@ -1,7 +1,7 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
-const SUPABASE_URL = "ВСТАВ_СЮДИ_PROJECT_URL";
-const SUPABASE_ANON_KEY = "ВСТАВ_СЮДИ_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://mweoiiswbdhktwjtflrn.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_2EGXflEqJgBgBAOryAFThQ_6oDoYsiv";
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 const SLOTS_COUNT = 5;
