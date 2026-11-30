@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaportalis — Відгуки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="headerArea">
+            <div id="header"></div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="instr.html">Правила</a></li>
+                    <li><a href="quiz.html">Вікторина</a></li>
+                    <li><a href="reviews.html">Відгуки</a></li>
+                    <li><a href="#">Про проєкт</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div id="flex">
+            <main>
+                <h1>Книга відгуків мандрівників</h1>
+
+                <!-- Форма (активна лише для тих, хто увійшов в акаунт) -->
+                <div id="review-form-box" class="box hidden">
+                    <p><strong>Залишити запис у бортовому журналі:</strong></p>
+                    <textarea id="review-input" rows="3" class="review-textarea" placeholder="Напиши свої враження від гри Вапорталіс..."></textarea>
+                    <button type="button" id="send-review-btn" class="btn-game" style="margin-top: 8px; cursor: pointer;">Опублікувати відгук</button>
+                    <p id="review-status" class="auth-message"></p>
+                </div>
+
+                <!-- Повідомлення для гостей -->
+                <div id="review-login-prompt" class="box">
+                    <p style="margin: 0;">Щоб залишити свій відгук, увійди в акаунт у бічній панелі праворуч →</p>
+                </div>
+
+                <h2 style="margin-top: 20px;">Усі відгуки:</h2>
+                <div id="reviews-list">
+                    <p>Завантаження записів...</p>
+                </div>
+            </main>
+
+            <aside id="rightSidebar">
+                <!-- Той самий блок кабінету, щоб можна було увійти прямо тут -->
+                <div id="auth-box" class="box auth-box">
+                    <h3>Кабінет мандрівника</h3>
+                    <div id="auth-logged-out">
+                        <input type="email" id="auth-email" placeholder="Email" class="auth-input">
+                        <input type="password" id="auth-password" placeholder="Пароль" class="auth-input">
+                        <div class="auth-actions">
+                            <button type="button" id="btn-login" class="btn-game auth-btn">Увійти</button>
+                            <button type="button" id="btn-signup" class="btn-game auth-btn btn-secondary">Реєстрація</button>
+                        </div>
+                    </div>
+                    <div id="auth-logged-in" class="hidden">
+                        <p class="auth-user-info">Привіт, <strong id="user-email-display"></strong>!</p>
+                        <button type="button" id="btn-logout" class="btn-game auth-btn">Вийти</button>
+                    </div>
+                    <p id="auth-message" class="auth-message"></p>
+                </div>
+
+                <h3>Про відгуки</h3>
+                <div class="box">
+                    <p>Тут зібрані враження гравців після партій у настільну гру та вікторину.</p>
+                </div>
+            </aside>
+        </div>
+
+        <footer id="footer">pelmeni</footer>
+    </div>
+
+    <div class="train-bar">
+        <img src="victorian-train-glittergfx.gif" alt="Вікторіанський поїзд" class="train-img">
+    </div>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="reviews.js"></script>
+</body>
+</html>
