@@ -785,8 +785,6 @@ function startCategory(categoryName) {
 
 function loadQuestion() {
     const q = getNextQuestion(currentCategory);
-
-    // Скидаємо попередній стан
     feedbackBox.classList.add("hidden");
     feedbackBox.classList.remove("is-correct", "is-wrong");
     nextControls.classList.add("hidden");
@@ -807,8 +805,6 @@ function loadQuestion() {
 function handleAnswer(selectedIndex, questionObj) {
     const allButtons = optionsContainer.querySelectorAll(".option-btn");
     const isCorrect = selectedIndex === questionObj.correct;
-
-    // Блокуємо повторні кліки та підсвічуємо кнопки
     allButtons.forEach((btn, idx) => {
         btn.disabled = true;
         if (idx === questionObj.correct) {
@@ -841,5 +837,5 @@ document.getElementById("back-to-cats-btn").addEventListener("click", showCatego
 document.getElementById("finish-turn-btn").addEventListener("click", showCategories);
 document.getElementById("next-question-btn").addEventListener("click", loadQuestion);
 
-// Запуск
+
 initCategories();
