@@ -577,7 +577,43 @@ strong {
     font-weight: 700;
     color: #120E0D;
 }
+/* ================= СТОРІНКА ВІДГУКІВ ================= */
+.review-textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    color: #120E0D;
+    background-color: #F3DEC9;
+    border: 2px solid #281D19;
+    border-radius: 6px;
+    resize: vertical;
+}
 
+.review-card {
+    background-color: #D8A482;
+    border: 2px solid #281D19;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #4A352B;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #9E5338;
+    padding-bottom: 4px;
+}
+
+.review-body {
+    margin: 0;
+    font-size: 15px;
+    color: #120E0D;
+    white-space: pre-wrap;
+}
 
 @media only screen and (max-width: 600px) {
     .categories-grid {
