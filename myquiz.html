@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaportalis — Мої вікторини</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="headerArea">
+            <div id="header"></div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="instr.html">Правила</a></li>
+                    <li><a href="quiz.html">Вікторина</a></li>
+                    <li><a href="myquiz.html">Мої вікторини</a></li>
+                    <li><a href="project.html">Про проєкт</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div id="flex">
+            <main>
+                <h1>Мої вікторини</h1>
+                <div id="account-status-banner" class="box">
+                    <p id="account-status-text" style="margin: 0;">Перевіряємо статус акаунта...</p>
+                </div>
+                <div id="saved-quizzes-section">
+                    <div class="quiz-top-bar">
+                        <h2 style="margin: 0;">Збережені категорії</h2>
+                        <button type="button" id="open-builder-btn" class="btn-game" style="cursor: pointer;">+ Нова вікторина</button>
+                    </div>
+                    <div id="saved-quizzes-list">
+                        <p>Увійди в акаунт праворуч, щоб переглядати та зберігати свої вікторини назавжди.</p>
+                    </div>
+                </div>
+                <div id="builder-section" class="hidden">
+                    <div class="quiz-top-bar">
+                        <h2 style="margin: 0;">Конструктор вікторини</h2>
+                        <button type="button" id="cancel-builder-btn" class="btn-small">← Назад до списку</button>
+                    </div>
+
+                    <div class="box">
+                        <label for="custom-quiz-title"><strong>Назва категорії / вікторини:</strong></label>
+                        <input type="text" id="custom-quiz-title" class="auth-input" style="margin-top: 6px; font-size: 15px;" placeholder="Наприклад: Таємниці парових машин">
+                    </div>
+                    <div id="question-slots-container"></div>
+
+                    <p id="builder-message" class="auth-message"></p>
+
+                    <div class="quiz-controls">
+                        <button type="button" id="save-quiz-btn" class="btn-game">Зберегти в акаунт</button>
+                        <button type="button" id="play-draft-btn" class="btn-game btn-secondary">Запустити вікторину</button>
+                    </div>
+                </div>
+                <div id="custom-play-section" class="hidden">
+                    <div class="quiz-top-bar">
+                        <span id="custom-play-title" class="category-badge">Назва вікторини</span>
+                        <button type="button" id="exit-play-btn" class="btn-small">← Вийти з гри</button>
+                    </div>
+
+                    <p id="custom-progress-text" style="font-weight: 800; margin-bottom: 10px;"></p>
+
+                    <div class="box question-box">
+                        <p id="custom-question-text" class="question-text"></p>
+                    </div>
+
+                    <div id="custom-options-container" class="options-list"></div>
+
+                    <div id="custom-feedback-box" class="feedback-box hidden">
+                        <p id="custom-feedback-status" class="feedback-status"></p>
+                    </div>
+
+                    <div id="custom-next-wrap" class="quiz-controls hidden">
+                        <button type="button" id="custom-next-btn" class="btn-game">Наступне запитання</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside id="rightSidebar">
+                <div id="auth-box" class="box auth-box">
+                    <h3>Кабінет мандрівника</h3>
+                    <div id="auth-logged-out">
+                        <input type="email" id="auth-email" placeholder="Email" class="auth-input">
+                        <input type="password" id="auth-password" placeholder="Пароль" class="auth-input">
+                        <div class="auth-actions">
+                            <button type="button" id="btn-login" class="btn-game auth-btn">Увійти</button>
+                            <button type="button" id="btn-signup" class="btn-game auth-btn btn-secondary">Реєстрація</button>
+                        </div>
+                    </div>
+                    <div id="auth-logged-in" class="hidden">
+                        <p class="auth-user-info">Привіт, <strong id="user-email-display"></strong>!</p>
+                        <button type="button" id="btn-logout" class="btn-game auth-btn">Вийти</button>
+                    </div>
+                    <p id="auth-message" class="auth-message"></p>
+                </div>
+
+                <h3>Як це працює</h3>
+                <div class="box">
+                    <p style="margin: 0;">Вкажи назву категорії, впиши запитання та 4 варіанти відповіді, познач правильний варіант і натисни «Запустити вікторину». Пояснення тут не потрібні.</p>
+                </div>
+            </aside>
+        </div>
+
+        <footer id="footer"></footer>
+    </div>
+
+    <div class="train-bar">
+        <img src="victorian-train-glittergfx.gif" alt="Вікторіанський поїзд" class="train-img">
+    </div>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="myquiz.js"></script>
+</body>
+</html>
