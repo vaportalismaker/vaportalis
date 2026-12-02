@@ -262,7 +262,6 @@ saveQuizBtn.addEventListener("click", async () => {
     await loadUserQuizzes();
 });
 
-// Видалення вікторини
 async function deleteQuiz(quizId) {
     if (!currentUser) return;
     const { error } = await supabase
