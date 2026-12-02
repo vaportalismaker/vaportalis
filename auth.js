@@ -38,7 +38,6 @@ function updateUI(session) {
     }
 }
 
-// Вхід
 btnLogin?.addEventListener("click", async () => {
     const email = emailInput.value.trim();
     const password = passwordInput.value;
@@ -60,7 +59,6 @@ btnLogin?.addEventListener("click", async () => {
     }
 });
 
-// Реєстрація
 btnSignup?.addEventListener("click", async () => {
     const email = emailInput.value.trim();
     const password = passwordInput.value;
@@ -84,14 +82,12 @@ btnSignup?.addEventListener("click", async () => {
     }
 });
 
-// Вихід
 btnLogout?.addEventListener("click", async () => {
     await supabase.auth.signOut();
     showMessage("Ти вийшов з акаунта.");
     updateUI(null);
 });
 
-// Перевірка поточної сесії при завантаженні та підписка на зміни між сторінками
 const { data: { session } } = await supabase.auth.getSession();
 updateUI(session);
 
