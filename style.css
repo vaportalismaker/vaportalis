@@ -75,7 +75,7 @@ a, button {
 
 .hover-preview-img {
     display: block;
-    position: fixed; /* тримається поверх сторінки, навіть якщо блок вузький */
+    position: fixed; 
     right: 24px;
     bottom: 24px;
     max-width: 260px;
@@ -577,7 +577,6 @@ strong {
     font-weight: 700;
     color: #120E0D;
 }
-/* ================= СТОРІНКА ВІДГУКІВ ================= */
 .review-textarea {
     width: 100%;
     padding: 10px;
