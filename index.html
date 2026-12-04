@@ -39,7 +39,25 @@
                         <div id="butwrapper">
                             <a href="quiz.html" class="btn-game">Перейти до вікторини</a>
                         </div>
-                
+                		<div id="rabbit-buddy">
+                            <div id="rabbit-bubble">Привіт, Мандрівнику!</div>
+                          
+                            <div id="rabbit-avatar" title="Натисни на мене!">
+                                <img id="rabbit-img" src="rabbit-idle.png" alt="Петрик" />
+                            </div>
+
+                            <div id="rabbit-chat" class="hidden">
+                                <div class="rabbit-header">
+                                    <span>Петрик</span>
+                                    <button id="rabbit-close">✕</button>
+                                </div>
+                                <div id="rabbit-messages"></div>
+                            <div class="rabbit-input-row">
+                              <input type="text" id="rabbit-input" placeholder="Спитай щось..." />
+                              <button id="rabbit-send">➤</button>
+                            </div>
+                          </div>
+                        </div>
                     </main>
                 <aside id="rightSidebar"><h2>Про що гра взагалі?</h2>
                 <div id="auth-box" class="box auth-box">
@@ -79,6 +97,7 @@
             <div class="train-bar">
                 <img src="victorian-train-glittergfx.gif" alt="Вікторіанський поїзд" class="train-img">
             </div>
-            <script type="module" src="auth.js"></script>          
+            <script type="module" src="auth.js"></script> 
+            <script src="rabbit.js"></script> 
 	</body>
 </html>
