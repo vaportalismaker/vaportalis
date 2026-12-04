@@ -613,7 +613,131 @@ strong {
     color: #120E0D;
     white-space: pre-wrap;
 }
+#rabbit-buddy {
+    position: relative; 
+    margin: 30px auto 30px auto; 
+    width: 100%;
+    max-width: 300px;
+    z-index: 100;
+    font-family: Nunito;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
+#rabbit-avatar {
+    width: 170px; 
+    height: auto;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+}
+
+#rabbit-avatar:hover {
+    transform: scale(1.07);
+}
+
+#rabbit-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#rabbit-bubble {
+    background: #281D19;
+    color: #C88A65;
+    padding: 10px 14px;
+    border-radius: 14px;
+    border: 2px solid #C88A65;
+    margin-bottom: 8px;
+    font-size: 14px;
+    text-align: center;
+    max-width: 260px;
+}
+
+
+#rabbit-chat {
+    width: 280px;
+    background: #120E0D;
+    color: #D9CFC1;
+    border-radius: 12px;
+    border: 2px solid #4A352B;
+    overflow: hidden;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+#rabbit-chat.hidden {
+    display: none;
+}
+
+.rabbit-header {
+    background: #281D19;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #9E5338;
+}
+
+#rabbit-close {
+    background: none;
+    border: none;
+    color: #f3e5d8;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#rabbit-messages {
+    height: 160px;
+    overflow-y: auto;
+    padding: 10px;
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.msg-bot {
+    background: #281D19;
+    border: 1px solid #4A352B;
+    padding: 7px 10px;
+    border-radius: 10px;
+    align-self: flex-start;
+}
+
+.msg-user {
+    background: #9E5338;
+    color: #281D19;
+    padding: 7px 10px;
+    border-radius: 10px;
+    align-self: flex-end;
+}
+
+.rabbit-input-row {
+    display: flex;
+    border-top: 1px solid #5c3a24;
+}
+
+#rabbit-input {
+    flex: 1;
+    background: #2b211a;
+    color: #fff;
+    border: none;
+    padding: 9px;
+    outline: none;
+    font-size: 13px;
+}
+
+  #rabbit-send {
+    background: #8c5230;
+    color: white;
+    border: none;
+    padding: 0 14px;
+    cursor: pointer;
+  }
 @media only screen and (max-width: 600px) {
     .categories-grid {
         grid-template-columns: 1fr;
