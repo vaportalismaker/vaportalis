@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, speed);
   }
 
-  speakText(bubble, 'Привіт, Мандрівнику! Натисни на мене, якщо хочеш побалакати 🎩');
+  speakText(bubble, 'Привіт, Мандрівнику! Натисни на мене, якщо хочеш побалакати');
 
   avatar.addEventListener('click', () => {
     chat.classList.toggle('hidden');
