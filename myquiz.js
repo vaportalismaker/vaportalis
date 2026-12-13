@@ -4,7 +4,7 @@ const SUPABASE_URL = "https://mweoiiswbdhktwjtflrn.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_2EGXflEqJgBgBAOryAFThQ_6oDoYsiv";
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-const SLOTS_COUNT = 5;
+const SLOTS_COUNT = 10;
 const OPTIONS_PER_QUESTION = 4;
 
 const statusBannerText = document.getElementById("account-status-text");
